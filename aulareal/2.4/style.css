@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+}
+
+/* GRID PRINCIPAL */
+.dashboard {
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr;
+    grid-template-rows: 80px auto 1fr 60px;
+    grid-template-areas:
+        "sidebar header header"
+        "sidebar cards cards"
+        "sidebar chart chart"
+        "sidebar footer footer";
+    height: 100vh;
+    gap: 15px;
+    padding: 15px;
+    background: #f4f6f9;
+}
+
+/* ÁREAS */
+.sidebar {
+    grid-area: sidebar;
+    background: #1f2937;
+    color: white;
+    padding: 20px;
+}
+
+.header {
+    grid-area: header;
+    background: #2563eb;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.cards {
+    grid-area: cards;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2x2 */
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.chart {
+    grid-area: chart;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.footer {
+    grid-area: footer;
+    background: #111827;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
